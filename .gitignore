@@ -1,0 +1,9 @@
+#temp
+node
+python
+typescript
+
+vendor
+.DS_Store
+node_modules
+store.db
