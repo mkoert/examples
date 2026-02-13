@@ -8,7 +8,7 @@ Directory Structure
 
 ```
 node
-|-
+|- ts-nest-ddd-cqrs-etl
 php
 |- shopping-cart
 python
@@ -19,7 +19,10 @@ typescript
 
 ## Node
 
-(to be added)
+### ts-nest-ddd-cqrs-etl
+
+WIP: Education app. Users will be imported and converted to be the same object structure.
+It will implement CQRS, in DDD.
 
 ## PHP
 
@@ -51,5 +54,9 @@ php interactive.php shopping
 
 ## Other Projects
 
+Delightful app for finding out what to wear when the weather is in the air
+
 [Weather To Wear](https://github.com/mkoert/weather-to-wear)
+
+Don't know enough? Look here for some fun facts
 [Real-Time Facts](https://github.com/mkoert/real-time-facts)
